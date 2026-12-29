@@ -1,0 +1,4 @@
+.venv
+doc-qa-ui
+*.pdf
+__pycache__
